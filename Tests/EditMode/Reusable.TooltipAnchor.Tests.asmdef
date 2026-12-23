@@ -1,0 +1,1 @@
+{"name": "Reusable.TooltipAnchor.Tests", "references": ["Reusable.TooltipAnchor"], "includePlatforms": ["Editor"], "optionalUnityReferences": ["TestAssemblies"], "autoReferenced": false}

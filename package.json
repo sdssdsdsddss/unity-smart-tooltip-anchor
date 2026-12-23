@@ -1,0 +1,24 @@
+{
+  "name": "com.sdasd.smart-tooltip-anchor",
+  "displayName": "Smart Tooltip Anchor",
+  "version": "0.1.0",
+  "unity": "2022.3",
+  "description": "Eight-way anchor placement with bounds-aware fallback.",
+  "license": "MIT",
+  "author": {
+    "name": "sdssdsdsddss",
+    "url": "https://github.com/sdssdsdsddss"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sdssdsdsddss/unity-smart-tooltip-anchor.git"
+  },
+  "documentationUrl": "https://github.com/sdssdsdsddss/unity-smart-tooltip-anchor#readme",
+  "samples": [
+    {
+      "displayName": "Quick Start",
+      "description": "Minimal Unity integration example",
+      "path": "Samples~/Quick Start"
+    }
+  ]
+}
